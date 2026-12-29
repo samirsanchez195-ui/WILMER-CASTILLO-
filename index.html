@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WAR ROOM | Observatorio Político, Social y Territorial de Oporapa – Huila</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <img src="WILMER .jpeg" alt="Logo Wilmer Castillo Cruz" class="sidebar-logo-img" />
+      <div class="sidebar-brand-text">
+        <h1>War Room Oporapa</h1>
+        <span>Observatorio Político &amp; Territorial</span>
+      </div>
+    </div>
+
+    <div class="sidebar-search">
+      <input type="text" id="globalSearch" placeholder="🔍 Filtrar secciones o temas..." />
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-group-label">Observatorio y Diagnóstico</div>
+      <a href="#sec-resumen" class="nav-link active"><span class="nav-num">01</span> Resumen ejecutivo</a>
+      <a href="#sec-diagnostico" class="nav-link"><span class="nav-num">02</span> Problemáticas municipales</a>
+      <a href="#sec-mapas" class="nav-link"><span class="nav-num">03</span> Mapa territorial</a>
+      <a href="#sec-opinion" class="nav-link"><span class="nav-num">04</span> Opinión pública y KPIs</a>
+      <a href="#sec-wilmer" class="nav-link"><span class="nav-num">05</span> Perfil Wilmer Castillo</a>
+      <a href="#sec-comparativo" class="nav-link"><span class="nav-num">06</span> Comparativo Wilmer vs Joan</a>
+      <a href="#sec-calculadora" class="nav-link"><span class="nav-num">07</span> Calculadora 5.000 sufragantes</a>
+      <a href="#sec-dinamicas" class="nav-link"><span class="nav-num">08</span> Dinámicas sociales y culturales</a>
+      <a href="#sec-plan" class="nav-link"><span class="nav-num">09</span> Cruce Plan de Desarrollo</a>
+      <a href="#sec-kpi-maestra" class="nav-link"><span class="nav-num">10</span> Matriz maestra de KPI</a>
+      <a href="#sec-dofa-municipal" class="nav-link"><span class="nav-num">11</span> DOFA municipal</a>
+      <a href="#sec-fuentes" class="nav-link"><span class="nav-num">12</span> Fuentes documentales</a>
+
+      <div class="nav-group-label">Agenda Pública 90 Días</div>
+      <a href="#sec-90-ejes" class="nav-link"><span class="nav-num">90.1</span> Ejes y cronograma (12 sem.)</a>
+      <a href="#sec-90-visitas" class="nav-link"><span class="nav-num">90.2</span> Agenda de visitas y ficha</a>
+      <a href="#sec-90-comunicacion" class="nav-link"><span class="nav-num">90.3</span> Plan de comunicación digital</a>
+      <a href="#sec-plan-contenido" class="nav-link"><span class="nav-num">90.4</span> Plan de contenido (90 días)</a>
+      <a href="#sec-estructura-campana" class="nav-link"><span class="nav-num">90.5</span> Estructura y equipos de campaña</a>
+      <a href="#sec-90-indicadores" class="nav-link"><span class="nav-num">90.6</span> Indicadores y tablero 90 días</a>
+      <a href="#sec-90-resultado" class="nav-link"><span class="nav-num">90.7</span> Resultado esperado al día 90</a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div><span class="status-dot"></span>Centro de análisis activo</div>
+      <div style="margin-top:4px;">Corte: 29 de diciembre de 2026</div>
+      <div>Estado: Versión de trabajo</div>
+    </div>
+  </aside>
+
+  <!-- MAIN WRAPPER -->
+  <div class="main-wrapper">
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+        <div class="topbar-meta">
+          <span class="badge badge-red">WAR ROOM</span>
+          <span class="badge badge-navy">Diagnóstico documental</span>
+          <span class="badge badge-slate">Corte: 29 de diciembre de 2026</span>
+          <span class="badge badge-amber">Versión de trabajo</span>
+        </div>
+      </div>
+      <div class="topbar-actions no-print">
+        <button class="btn" id="themeToggle">🌙 Modo Oscuro</button>
+        <button class="btn btn-navy" onclick="window.print()">🖨️ Imprimir / PDF</button>
+      </div>
+    </header>
+
+    <main class="content-container">
+
+      <!-- HERO BANNER -->
+      <section class="hero-banner">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-left">
+          <div class="hero-kicker">WAR ROOM | Observatorio político, social y territorial</div>
+          <h1 class="hero-title">Oporapa – Huila: Diagnóstico Documental &amp; Agenda Pública de 90 Días</h1>
+          <p class="hero-subtitle">
+            Este es el desarrollo directamente en el chat. Lo organizo como un centro de análisis, no como una plantilla.
+            La información que no esté respaldada queda identificada como pendiente; no voy a rellenar vacíos con cifras inventadas.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <img src="WILMER .jpeg" alt="Wilmer Castillo Cruz" style="height:44px;border-radius:8px;background:#fff;padding:3px 8px;" />
+            <span class="badge badge-slate" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.2);">
+              12 Semanas · Trabajo Territorial · Comunicación Pública
+            </span>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-portrait-card" data-zoom-src="776130265_1360236095698089_4224720861356836745_n.jpeg" data-zoom-caption="Wilmer Castillo Cruz — Perfil público y agenda territorial Oporapa">
+            <img src="776130265_1360236095698089_4224720861356836745_n.jpeg" alt="Wilmer Castillo Cruz" style="cursor:zoom-in;" />
+            <div class="caption">Wilmer Castillo Cruz</div>
+            <div class="subcaption">Oporapa Participativa</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. RESUMEN EJECUTIVO -->
+      <section id="sec-resumen" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">01</span> 1. Resumen ejecutivo</h2>
+          <span class="source-cite">Fuente: sirhuila.gov.co+1 · TerriData DNP · Ley 617</span>
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <p style="font-size:0.95rem;color:var(--text-secondary);">
+            Oporapa tiene una condición estructural que debe orientar cualquier diagnóstico: es un municipio predominantemente rural.
+            TerriData del DNP reportó <strong>12.701 habitantes en 2024</strong> y una superficie de <strong>150 km²</strong>.
+            Una ficha departamental con proyecciones para 2025 sitúa la población en <strong>12.843 habitantes</strong>, de los cuales
+            <strong>10.431 corresponderían al área rural</strong> y <strong>2.412 a la cabecera</strong>.
+            Son cortes distintos y no deben mezclarse como una sola serie.
+          </p>
+          <span class="source-cite">sirhuila.gov.co+1</span>
+        </div>
+
+        <div class="grid-4">
+          <div class="kpi-card">
+            <div class="kpi-label">Población 2024</div>
+            <div class="kpi-value">12.701</div>
+            <div class="kpi-sub">TerriData · DNP</div>
+          </div>
+          <div class="kpi-card red">
+            <div class="kpi-label">Población rural proyectada 2025</div>
+            <div class="kpi-value">81,21%</div>
+            <div class="kpi-sub">10.431 habitantes (2.412 cabecera / 12.843 total)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Superficie municipal</div>
+            <div class="kpi-value">150 km²</div>
+            <div class="kpi-sub">TerriData · DNP</div>
+          </div>
+          <div class="kpi-card red">
+            <div class="kpi-label">Categoría municipal</div>
+            <div class="kpi-value">Sexta</div>
+            <div class="kpi-sub">Ley 617 · vigencia 2024</div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Lectura principal:</strong> la agenda de desarrollo de Oporapa no puede limitarse a obras de cabecera. La conectividad rural, el saneamiento, el acceso efectivo a servicios, la economía campesina y la gestión del riesgo deben evaluarse vereda por vereda, sin asumir que una obra o cobertura municipal resuelve las brechas de todo el territorio.
+        </div>
+      </section>
+
+      <!-- 2. DIAGNÓSTICO DE PROBLEMÁTICAS MUNICIPALES -->
+      <section id="sec-diagnostico" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">02</span> 2. Diagnóstico de problemáticas municipales</h2>
+        </div>
+
+        <!-- 2.1 -->
+        <div class="card" style="margin-bottom:20px;">
+          <div class="card-title">
+            <span>2.1 Servicios públicos, agua y saneamiento</span>
+            <span class="badge badge-red">Brecha territorial documentada</span>
+          </div>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:14px;">
+            El diagnóstico de salud municipal con datos de 2024 reporta diferencias importantes entre cabecera y resto:
+          </p>
+
+          <div class="grid-2">
+            <div class="table-wrap" style="margin-bottom:0;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Servicio</th>
+                    <th>Cabecera</th>
+                    <th>Resto / rural</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Electricidad</strong></td>
+                    <td>100%</td>
+                    <td>84,12%</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Acueducto</strong></td>
+                    <td>100%</td>
+                    <td>90,67%</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Alcantarillado</strong></td>
+                    <td>95,7%</td>
+                    <td>42,22%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="card" style="background:var(--bg-surface-alt);">
+              <div style="font-size:0.82rem;font-weight:700;margin-bottom:10px;">Comparativo visual Cabecera (Azul) vs Resto/Rural (Rojo)</div>
+              <div class="bar-row">
+                <div class="bar-label"><span>Electricidad</span><span>100% vs 84,12%</span></div>
+                <div class="bar-track"><div class="bar-fill-urban" style="width:100%;"></div></div>
+                <div class="bar-track" style="margin-top:3px;"><div class="bar-fill-rural" style="width:84.12%;"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-label"><span>Acueducto</span><span>100% vs 90,67%</span></div>
+                <div class="bar-track"><div class="bar-fill-urban" style="width:100%;"></div></div>
+                <div class="bar-track" style="margin-top:3px;"><div class="bar-fill-rural" style="width:90.67%;"></div></div>
+              </div>
+              <div class="bar-row" style="margin-bottom:0;">
+                <div class="bar-label"><span>Alcantarillado</span><span>95,7% vs 42,22%</span></div>
+                <div class="bar-track"><div class="bar-fill-urban" style="width:95.7%;"></div></div>
+                <div class="bar-track" style="margin-top:3px;"><div class="bar-fill-rural" style="width:42.22%;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-size:0.82rem;color:var(--text-muted);margin:12px 0;">
+            Fuente: documento de análisis de situación de salud municipal, con base en DANE/ICEE 2019 y corte presentado para 2024. No equivale a una medición de continuidad o calidad actual del servicio. <span class="source-cite">huila.gov.co</span>
+          </p>
+
+          <p style="font-size:0.9rem;font-weight:600;margin-bottom:8px;">Hay dos asuntos que deben investigarse con especial cuidado:</p>
+          <ul class="clean-list">
+            <li><strong>Saneamiento rural:</strong> el indicador de alcantarillado para el resto del municipio es considerablemente inferior al de cabecera. Se debe verificar qué hogares tienen alcantarillado, cuáles usan soluciones individuales y cuáles carecen de una solución sanitaria adecuada.</li>
+            <li><strong>Agua para consumo humano:</strong> el IRCA urbano reportado para 2024 fue <strong>9,83</strong>, frente a <strong>3,34 para el Huila</strong>. El documento clasifica el resultado urbano como riesgo bajo. Esto no permite concluir que todos los acueductos rurales tengan la misma calidad.</li>
+          </ul>
+
+          <div class="callout warning">
+            <strong>Un hecho relevante modifica la lectura territorial:</strong> la Gobernación informó que el <strong>31 de agosto de 2025</strong> entregó un sistema de alcantarillado en la vereda <strong>El Carmen</strong>, con inversión superior a <strong>COP 6.000 millones</strong> y beneficio anunciado para más de <strong>2.000 habitantes</strong>. Por tanto, el indicador rural de 2024 no debe utilizarse como si reflejara la situación posterior a esa entrega. Hay que comprobar conexiones domiciliarias, operación, mantenimiento y cobertura efectiva. <span class="source-cite">huila.gov.co+1</span>
+          </div>
+
+          <p style="font-size:0.9rem;font-weight:700;margin-bottom:8px;">Indicadores que deben entrar al tablero:</p>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>KPI</th>
+                  <th>Fórmula</th>
+                  <th>Desagregación</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Cobertura efectiva de agua</strong></td>
+                  <td>Hogares con servicio funcional / hogares</td>
+                  <td>Cabecera, vereda y sistema</td>
+                </tr>
+                <tr>
+                  <td><strong>Agua apta</strong></td>
+                  <td>Muestras conformes / muestras tomadas</td>
+                  <td>Por acueducto</td>
+                </tr>
+                <tr>
+                  <td><strong>Continuidad</strong></td>
+                  <td>Horas de servicio al día</td>
+                  <td>Por sistema</td>
+                </tr>
+                <tr>
+                  <td><strong>Saneamiento adecuado</strong></td>
+                  <td>Hogares con solución sanitaria funcional / hogares</td>
+                  <td>Urbano y rural</td>
+                </tr>
+                <tr>
+                  <td><strong>Tratamiento de aguas residuales</strong></td>
+                  <td>Caudal tratado / caudal generado</td>
+                  <td>Sistema o centro poblado</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 2.2 y 2.3 -->
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title">
+              <span>2.2 Vías, transporte y conectividad rural</span>
+              <span class="source-cite">huila.gov.co</span>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:10px;">
+              La vía <strong>Cruce Saladoblanco–Oporapa</strong> es un corredor estratégico. La Gobernación reportó estudios y diseños para intervenir <strong>5,8 km</strong>, con pavimento flexible, reconstrucción y construcción de alcantarillas, muros de contención, cunetas y señalización.
+            </p>
+            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:10px;">
+              El proyecto representa una intervención importante, pero no debe confundirse con la solución integral de la red terciaria.
+            </p>
+            <p style="font-size:0.88rem;font-weight:700;">Problemas que debe medir el observatorio:</p>
+            <ul class="clean-list">
+              <li>Tramos veredales que pierden transitabilidad en temporada de lluvias.</li>
+              <li>Costos y tiempos de transporte de productos agrícolas.</li>
+              <li>Acceso de estudiantes a sedes educativas.</li>
+              <li>Tiempo de desplazamiento hasta servicios de salud.</li>
+              <li>Puntos críticos de derrumbes, pérdida de banca, drenaje y puentes.</li>
+              <li>Costos de mantenimiento y disponibilidad de maquinaria.</li>
+            </ul>
+            <div class="callout danger" style="margin-bottom:0;">
+              En <strong>junio de 2025</strong> la Gobernación reportó afectaciones por lluvias en Oporapa, con daños a infraestructura vial y habitacional, y alertas por deslizamientos. Esto hace necesario integrar gestión del riesgo y mantenimiento preventivo en el diagnóstico vial. <span class="source-cite">huila.gov.co</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">
+              <span>2.3 Educación</span>
+              <span class="source-cite">sirhuila.gov.co</span>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:12px;">
+              El Plan de Desarrollo 2024–2027 presenta matrícula 2024 para algunas instituciones: <strong>623 estudiantes en El Carmen</strong> y <strong>63 en Alto Caparrosa</strong>, entre los datos visibles de la tabla. No son el total municipal.
+            </p>
+            <p style="font-size:0.88rem;font-weight:700;">El diagnóstico completo debe incorporar:</p>
+            <ul class="clean-list">
+              <li>Matrícula por institución, sede, nivel y zona.</li>
+              <li>Deserción y ausentismo.</li>
+              <li>Transporte escolar y tiempos de desplazamiento.</li>
+              <li>Estado de aulas, baterías sanitarias, restaurantes y conectividad.</li>
+              <li>Resultados de aprendizaje y pruebas Saber.</li>
+              <li>Acceso a educación media, técnica, tecnológica y superior.</li>
+              <li>Oferta cultural, deportiva y tecnológica para niños y jóvenes.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2.4 y 2.5 -->
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title"><span>2.4 Economía campesina y empleo</span></div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:12px;">
+              Los programas de gobierno de 2023 mencionan producción cafetera, asistencia técnica agropecuaria, empleo, turismo rural y protección ambiental. Esos temas son pertinentes para el diagnóstico, pero la existencia de una propuesta no demuestra que haya sido ejecutada ni que haya producido resultados.
+            </p>
+            <p style="font-size:0.88rem;font-weight:700;margin-bottom:8px;">El tablero económico debería recoger:</p>
+            <div class="table-wrap" style="margin-bottom:0;">
+              <table>
+                <thead>
+                  <tr><th>Dimensión</th><th>Indicador verificable</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Producción</strong></td><td>Toneladas o carga producida por cultivo</td></tr>
+                  <tr><td><strong>Productividad</strong></td><td>Producción por hectárea</td></tr>
+                  <tr><td><strong>Comercialización</strong></td><td>Precio promedio recibido en finca</td></tr>
+                  <tr><td><strong>Costos</strong></td><td>Costo de producción por unidad</td></tr>
+                  <tr><td><strong>Asociatividad</strong></td><td>Organizaciones activas con actividad demostrable</td></tr>
+                  <tr><td><strong>Empleo</strong></td><td>Ocupación rural y empleo formal registrado</td></tr>
+                  <tr><td><strong>Transformación</strong></td><td>Productos con transformación o valor agregado local</td></tr>
+                  <tr><td><strong>Turismo</strong></td><td>Prestadores inscritos y visitantes registrados</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title"><span>2.5 Ambiente y gestión del riesgo</span></div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:10px;">
+              La protección de fuentes hídricas, la conservación de bosques, el manejo de residuos, la erosión y la prevención de deslizamientos deben tratarse como asuntos de gestión pública medibles.
+            </p>
+            <p style="font-size:0.88rem;font-weight:700;">El observatorio necesita cruzar:</p>
+            <ul class="clean-list">
+              <li>POMCA y microcuencas abastecedoras.</li>
+              <li>Concesiones y permisos de agua.</li>
+              <li>Calidad del agua por sistema.</li>
+              <li>Áreas de conservación y restauración.</li>
+              <li>Puntos de disposición de residuos.</li>
+              <li>Inventario de amenazas y movimientos en masa.</li>
+              <li>Viviendas, escuelas y vías expuestas a riesgo.</li>
+            </ul>
+            <div class="callout warning" style="margin-bottom:0;">
+              No hay base suficiente en la información consultada para asignar porcentajes de deterioro ambiental o número de familias expuestas por vereda. <strong>Esos valores quedan pendientes de fuentes primarias.</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. MAPA DE NECESIDADES Y OPORTUNIDADES TERRITORIALES -->
+      <section id="sec-mapas" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">03</span> 3. Mapa de necesidades y oportunidades territoriales</h2>
+        </div>
+
+        <p style="font-size:0.92rem;color:var(--text-secondary);margin-bottom:14px;">
+          Los siguientes mapas son una primera representación de los lugares identificados en el diagnóstico. <strong>No son mapas de aceptación electoral ni de concentración de simpatizantes.</strong>
+        </p>
+
+        <div class="grid-2">
+          <!-- Mapa oficial -->
+          <div class="card">
+            <div class="card-title">
+              <span>Mapa Veredal Oficial — Municipio de Oporapa (Gobernación del Huila)</span>
+              <span class="badge badge-navy">Clic para ampliar</span>
+            </div>
+            <div class="map-toolbar">
+              <button class="pin-btn active" data-zone="cabecera">🏛️ Cabecera municipal</button>
+              <button class="pin-btn" data-zone="carmen">💧 El Carmen</button>
+              <button class="pin-btn" data-zone="sanroque">🛣️ San Roque</button>
+              <button class="pin-btn" data-zone="caparrosa">🎓 Alto Caparrosa</button>
+              <button class="pin-btn" data-zone="resto">🌿 Resto de veredas</button>
+            </div>
+            <div id="mapDetailBox" class="callout" style="margin-bottom:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+                <strong>Cabecera municipal de Oporapa</strong>
+                <span class="badge badge-navy">4,5 • Corporate office • Abierto</span>
+              </div>
+              <p style="font-size:0.86rem;margin-bottom:6px;"><strong>Asunto que debe verificarse:</strong> Saneamiento, agua, gestión de residuos y calidad de servicios</p>
+              <p style="font-size:0.86rem;margin-bottom:6px;"><strong>Oportunidad de desarrollo:</strong> Mejoramiento de redes, tratamiento, espacio público y gestión de servicios</p>
+              <p style="font-size:0.8rem;color:var(--text-muted);"><strong>Referencia de tablero:</strong> Cabecera: servicios públicos y espacio urbano (4,5 • Corporate office • Abierto)</p>
+            </div>
+            <div class="map-stage" data-zoom-src="MAPA OPORAPA.jpg" data-zoom-caption="Mapa oficial del Municipio de Oporapa — Gobernación del Huila">
+              <img src="MAPA OPORAPA.jpg" alt="Mapa del Municipio de Oporapa" />
+            </div>
+            <div style="margin-top:10px;display:flex;gap:10px;align-items:center;">
+              <img src="images.jpeg" alt="Vista aérea Oporapa" style="width:90px;height:60px;object-fit:cover;border-radius:6px;cursor:zoom-in;" data-zoom-src="images.jpeg" data-zoom-caption="Vista aérea de la cabecera municipal de Oporapa, Huila" />
+              <div style="font-size:0.78rem;color:var(--text-muted);">
+                <strong>Vista de cabecera municipal (Oporapa):</strong> Haz clic en el mapa veredal o en la fotografía aérea para inspeccionar en pantalla completa.
+              </div>
+            </div>
+          </div>
+
+          <!-- 3.1 y 3.2 Tablas y fichas -->
+          <div>
+            <div class="card" style="margin-bottom:16px;">
+              <div class="card-title"><span>3.1 Mapa de necesidades públicas</span><span>🏛️ 💧 🛣️</span></div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+                <span class="badge badge-slate">Cabecera municipal de Oporapa · 4,5 • Corporate office · Abierto</span>
+                <span class="badge badge-slate">El Carmen · 5,0 • Housing complex</span>
+                <span class="badge badge-slate">San Roque · 4,7 • Park · Abierto</span>
+              </div>
+              <div class="table-wrap" style="margin-bottom:12px;">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Lugar</th>
+                      <th>Asunto que debe verificarse</th>
+                      <th>Oportunidad de desarrollo</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>Cabecera municipal</strong></td>
+                      <td>Saneamiento, agua, gestión de residuos y calidad de servicios</td>
+                      <td>Mejoramiento de redes, tratamiento, espacio público y gestión de servicios</td>
+                    </tr>
+                    <tr>
+                      <td><strong>El Carmen</strong></td>
+                      <td>Operación y conexiones del alcantarillado entregado en 2025; acceso vial y educativo</td>
+                      <td>Evaluación de funcionamiento, mantenimiento y saneamiento integral</td>
+                    </tr>
+                    <tr>
+                      <td><strong>San Roque</strong></td>
+                      <td>Transitabilidad, drenajes, acceso a servicios y conectividad</td>
+                      <td>Mantenimiento preventivo y acceso rural</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Alto Caparrosa</strong></td>
+                      <td>Acceso educativo y conectividad</td>
+                      <td>Fortalecimiento de sede, transporte y conectividad</td>
+                    </tr>
+                    <tr>
+                      <td><strong>Resto de veredas</strong></td>
+                      <td>Agua, saneamiento, vías, producción y gestión del riesgo</td>
+                      <td>Inventario de necesidades y proyectos priorizados por evidencia</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="callout warning" style="margin-bottom:0;font-size:0.82rem;">
+                <strong>Advertencia cartográfica:</strong> las coordenadas de El Carmen y San Roque son referencias de los puestos de votación disponibles en el estudio previo; no son límites veredales ni localizaciones exactas de cada infraestructura. La cabecera está localizada por nombre de municipio. Antes de usar el mapa para decisiones de inversión se debe incorporar cartografía oficial y coordenadas verificadas de escuelas, acueductos, puentes, vías y centros de salud.
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-title"><span>3.2 Mapa de oportunidades de desarrollo</span><span>🏙️ 💧 🛣️</span></div>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+                <span class="badge badge-navy">Cabecera: servicios públicos y espacio urbano · 4,5 • Corporate office · Abierto</span>
+                <span class="badge badge-green">El Carmen: saneamiento y operación · 3,7 • Housing society · Abierto</span>
+                <span class="badge badge-amber">San Roque: conectividad y mantenimiento vial · 4,7 • Housing society</span>
+              </div>
+              <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:8px;">
+                Este mapa señala oportunidades temáticas, no proyectos aprobados ni presupuestos disponibles. La priorización técnica debería hacerse con una <strong>matriz de cuatro variables</strong>:
+              </p>
+              <ol class="clean-list" style="margin-bottom:0;">
+                <li>Magnitud de la necesidad.</li>
+                <li>Número de habitantes beneficiarios.</li>
+                <li>Reducción de la brecha entre cabecera y ruralidad.</li>
+                <li>Viabilidad técnica, predial, ambiental y presupuestal.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. OBSERVATORIO DE OPINIÓN PÚBLICA -->
+      <section id="sec-opinion" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">04</span> 4. Observatorio de opinión pública: reconocimiento, aceptación y percepción</h2>
+        </div>
+
+        <div class="callout" style="margin-bottom:18px;">
+          Estos indicadores deben medirse con una metodología neutral, sin convertirlos en un mapa de persuasión electoral. Es posible evaluar la percepción ciudadana sobre los servicios, la gestión municipal, la confianza institucional y el conocimiento de los problemas de Oporapa.
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <div class="card-title"><span>4.1 KPI de opinión pública</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>KPI</th>
+                  <th>Qué mide</th>
+                  <th>Fórmula</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Reconocimiento espontáneo</strong></td><td>Conocimiento no inducido de instituciones o actores públicos</td><td>Menciones espontáneas / encuestados × 100</td></tr>
+                <tr><td><strong>Reconocimiento asistido</strong></td><td>Identificación al presentar nombres o instituciones</td><td>Identifican / encuestados × 100</td></tr>
+                <tr><td><strong>Favorabilidad institucional</strong></td><td>Opinión favorable sobre una institución</td><td>Favorables / respuestas válidas × 100</td></tr>
+                <tr><td><strong>Aceptación de gestión</strong></td><td>Aprobación de una gestión pública evaluada</td><td>Aprueban / respuestas válidas × 100</td></tr>
+                <tr><td><strong>Rechazo de gestión</strong></td><td>Opinión desfavorable</td><td>Desfavorables / respuestas válidas × 100</td></tr>
+                <tr><td><strong>Confianza institucional</strong></td><td>Confianza declarada en entidades públicas</td><td>Confían / respuestas válidas × 100</td></tr>
+                <tr><td><strong>Conocimiento de problemas</strong></td><td>Reconocimiento de problemas locales</td><td>Respuestas correctas / encuestados × 100</td></tr>
+                <tr><td><strong>Percepción de mejora</strong></td><td>Ciudadanos que perciben mejora en un servicio</td><td>Reportan mejora / respuestas válidas × 100</td></tr>
+                <tr><td><strong>Satisfacción de servicios</strong></td><td>Evaluación de agua, vías, salud, educación, aseo</td><td>Satisfechos / usuarios encuestados × 100</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout warning" style="margin-bottom:0;">
+            <strong>Diferencia conceptual:</strong> reconocimiento no equivale a aceptación; aceptación no equivale a confianza; y ninguna de estas variables equivale a intención de voto. Cada una necesita pregunta, escala, denominador y ficha técnica propios.
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title"><span>4.2 Cómo medirlos correctamente</span></div>
+            <p style="font-size:0.88rem;color:var(--text-secondary);">Para que los resultados sean consistentes, cada encuesta debe registrar:</p>
+            <ul class="clean-list">
+              <li>Fecha y periodo de levantamiento.</li>
+              <li>Universo de estudio y población objetivo.</li>
+              <li>Tamaño de muestra y método de selección.</li>
+              <li>Cobertura urbana y rural.</li>
+              <li>Cuestionario y orden de preguntas.</li>
+              <li>No respuesta y ponderaciones.</li>
+              <li>Margen de error, cuando el diseño permita calcularlo.</li>
+              <li>Base anonimizada y ficha técnica pública.</li>
+            </ul>
+            <div class="callout danger" style="margin-bottom:0;">
+              No asigno porcentajes de reconocimiento o aceptación a Wilmer ni a Joan porque <strong>no tenemos una encuesta representativa que los mida</strong>. Hacerlo sería inventar una línea base.
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title"><span>4.3 Semáforo de lectura para los indicadores</span></div>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:12px;">
+              Los rangos siguientes son criterios de monitoreo que propongo para servicios y percepción institucional; no son resultados observados ni estándares oficiales.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Resultado</th><th>Lectura para servicios y gestión</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="badge badge-red">Menos de 40%</span></td>
+                    <td>Situación crítica de percepción o cobertura; investigar causas</td>
+                  </tr>
+                  <tr>
+                    <td><span class="badge badge-amber">40% a 59,9%</span></td>
+                    <td>Desempeño bajo o percepción dividida</td>
+                  </tr>
+                  <tr>
+                    <td><span class="badge badge-navy">60% a 79,9%</span></td>
+                    <td>Resultado intermedio; identificar brechas</td>
+                  </tr>
+                  <tr>
+                    <td><span class="badge badge-green">80% o más</span></td>
+                    <td>Resultado favorable; comprobar sostenibilidad y desigualdades</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:0;">
+              Para aceptación institucional se debe publicar además la proporción neutral, desfavorable y de no respuesta. Un promedio aislado puede ocultar polarización o desconocimiento.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. PERFIL PÚBLICO DE WILMER CASTILLO CRUZ -->
+      <section id="sec-wilmer" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">05</span> 5. Perfil público y arquetipo descriptivo de Wilmer Castillo Cruz</h2>
+          <div style="display:flex;gap:6px;">
+            <span class="badge badge-navy">Arquetipo documental provisional</span>
+            <span class="badge badge-amber">No es calificación de idoneidad</span>
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:18px;">
+          <div class="card" style="display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap;">
+            <img src="776130265_1360236095698089_4224720861356836745_n.jpeg" alt="Wilmer Castillo Cruz" style="width:130px;height:165px;object-fit:cover;object-position:top;border-radius:10px;cursor:zoom-in;" data-zoom-src="776130265_1360236095698089_4224720861356836745_n.jpeg" data-zoom-caption="Wilmer Castillo Cruz" />
+            <div style="flex:1;min-width:220px;">
+              <h3 style="font-size:1.05rem;margin-bottom:6px;">Arquetipo: liderazgo empresarial-comunitario, productivo y ambiental</h3>
+              <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:10px;">
+                Esta descripción se desprende de la presentación pública y los ejes programáticos atribuidos a su candidatura de 2023. No constituye una prueba de resultados empresariales, generación de empleo, liderazgo social efectivo o ejecución ambiental.
+              </p>
+              <div class="callout" style="margin-bottom:0;padding:10px 14px;">
+                <strong>5.1 Trayectoria electoral documentada:</strong> En las elecciones de Alcaldía de 2023, Wilmer Castillo Cruz obtuvo <strong>680 votos</strong>, equivalentes al <strong>10,23% de los votos válidos</strong>, y ocupó el <strong>cuarto lugar entre siete candidaturas</strong>. <span class="source-cite">gbialdía+1</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title"><span>5.2 Ejes programáticos documentados</span></div>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:8px;">
+              El programa de gobierno <strong>“Oporapa Participativa – El pesebre que queremos”</strong>, según la información del estudio anterior, aborda:
+            </p>
+            <ul class="clean-list">
+              <li>Economía cafetera y desarrollo productivo.</li>
+              <li>Asistencia técnica agropecuaria.</li>
+              <li>Empleo y oportunidades para jóvenes.</li>
+              <li>Vías rurales y conectividad.</li>
+              <li>Protección de fuentes hídricas y bosques.</li>
+              <li>Turismo rural y ambiental.</li>
+              <li>Participación ciudadana y veedurías.</li>
+            </ul>
+            <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0;">
+              Son propuestas programáticas. Para calificarlas como resultados se requieren contratos, informes de ejecución, productos, beneficiarios y verificaciones independientes.
+            </p>
+          </div>
+        </div>
+
+        <!-- 5.3 Matriz -->
+        <div class="card" style="margin-bottom:18px;">
+          <div class="card-title"><span>5.3 Matriz de fortalezas documentales y asuntos por verificar</span></div>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Dimensión</th>
+                  <th>Lo que puede sostenerse</th>
+                  <th>Lo que falta comprobar</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Perfil productivo</strong></td><td>El programa prioriza economía cafetera y asistencia agropecuaria</td><td>Actividad empresarial, matrícula mercantil, experiencia y resultados</td></tr>
+                <tr><td><strong>Empleo</strong></td><td>El programa menciona generación de empleo</td><td>Número de empleos, duración, formalización y soportes</td></tr>
+                <tr><td><strong>Ambiente</strong></td><td>El programa incluye protección ambiental</td><td>Acciones realizadas, convenios, permisos y resultados medibles</td></tr>
+                <tr><td><strong>Participación</strong></td><td>El programa plantea veedurías y participación</td><td>Actas, procesos participativos y continuidad</td></tr>
+                <tr><td><strong>Gestión</strong></td><td>Hay una agenda programática identificable</td><td>Experiencia administrativa y ejecución de proyectos</td></tr>
+                <tr><td><strong>Trayectoria electoral</strong></td><td>680 votos y 10,23% en 2023</td><td>No permite inferir apoyo actual ni pronóstico futuro</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 5.4 DOFA Wilmer -->
+        <div class="card">
+          <div class="card-title"><span>5.4 DOFA documental de Wilmer</span></div>
+          <div class="dofa-grid" style="margin-bottom:14px;">
+            <div class="dofa-box f">
+              <h4>Fortalezas documentales</h4>
+              <ul class="clean-list">
+                <li>Agenda pública reconocible alrededor del desarrollo productivo y rural.</li>
+                <li>Inclusión explícita de asuntos ambientales y de participación.</li>
+                <li>Experiencia de presentación electoral municipal en 2023, documentada por resultados oficiales publicados.</li>
+              </ul>
+            </div>
+            <div class="dofa-box d">
+              <h4>Debilidades de información</h4>
+              <ul class="clean-list">
+                <li>No se ha consolidado aquí una hoja de vida institucional completa.</li>
+                <li>No hay una serie verificada de resultados empresariales o empleos atribuibles.</li>
+                <li>No hay evidencia suficiente para medir ejecución de sus propuestas ambientales.</li>
+                <li>La votación de 2023 es un dato histórico, no una medición de reconocimiento actual.</li>
+              </ul>
+            </div>
+            <div class="dofa-box o">
+              <h4>Oportunidades de desarrollo público</h4>
+              <ul class="clean-list">
+                <li>Documentar proyectos productivos con resultados verificables.</li>
+                <li>Publicar evidencia de iniciativas ambientales y comunitarias.</li>
+                <li>Contrastar propuestas con indicadores del Plan de Desarrollo municipal.</li>
+                <li>Desarrollar una agenda pública medible sobre economía campesina, agua y vías.</li>
+              </ul>
+            </div>
+            <div class="dofa-box a">
+              <h4>Vulnerabilidades documentales</h4>
+              <ul class="clean-list">
+                <li>Afirmaciones empresariales o contractuales sin soportes individualizados.</li>
+                <li>Riesgo de confundir contratos de una empresa con contratos personales.</li>
+                <li>Riesgo de presentar compromisos de programa como logros ejecutados.</li>
+                <li>Ausencia de una evaluación independiente de resultados.</li>
+              </ul>
+            </div>
+          </div>
+          <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:0;">
+            Esta matriz identifica vacíos y atributos verificables del registro público; no es un manual para atacar a una persona ni para explotar debilidades electorales.
+          </p>
+        </div>
+      </section>
+
+      <!-- 6. COMPARATIVO DOCUMENTAL -->
+      <section id="sec-comparativo" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">06</span> 6. Comparativo documental: Wilmer Castillo y Joan Manuel Muñoz Motta</h2>
+          <span class="source-cite">La República+1 · SIGEP · Detalle HV+1</span>
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <p style="font-size:0.92rem;color:var(--text-secondary);margin-bottom:12px;">
+            El nombre registrado en las fuentes electorales es <strong>Joan Manuel Muñoz Motta</strong>.
+            En 2023, Joan obtuvo <strong>1.020 votos (15,34%)</strong> y Wilmer <strong>680 (10,23%)</strong>. La diferencia fue de <strong>340 votos y 5,11 puntos porcentuales</strong>. Es una comparación histórica de resultados, no una medida de aceptación presente. <span class="source-cite">La República+1</span>
+          </p>
+          <div class="bar-row">
+            <div class="bar-label"><span>Joan Manuel Muñoz Motta (2023)</span><span>1.020 votos (15,34%)</span></div>
+            <div class="bar-track"><div class="bar-fill-urban" style="width:15.34%;"></div></div>
+          </div>
+          <div class="bar-row" style="margin-bottom:0;">
+            <div class="bar-label"><span>Wilmer Castillo Cruz (2023)</span><span>680 votos (10,23%)</span></div>
+            <div class="bar-track"><div class="bar-fill-rural" style="width:10.23%;"></div></div>
+          </div>
+        </div>
+
+        <!-- 6.1 Arquetipos -->
+        <h3 style="font-size:1.05rem;margin-bottom:12px;">6.1 Arquetipos públicos descriptivos</h3>
+        <div class="grid-2" style="margin-bottom:18px;">
+          <div class="card" style="border-top:4px solid var(--accent-red);">
+            <div class="card-title"><span>Wilmer Castillo Cruz</span><span class="badge badge-red">Empresarial-comunitario</span></div>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:8px;">
+              Énfasis programático en economía cafetera, desarrollo productivo, participación comunitaria, infraestructura rural y ambiente.
+            </p>
+            <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:8px;">
+              Fuente: programa <strong>Oporapa Participativa</strong>.
+            </p>
+            <p style="font-size:0.84rem;color:var(--text-secondary);margin-bottom:0;">
+              El perfil de Wilmer se basa en su programa, que lo presenta como comerciante de Oporapa y formula una agenda de 13 ejes. No confirma por sí solo resultados empresariales o ambientales. <span class="source-cite">Alcantarillado</span>
+            </p>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--accent-navy);">
+            <div class="card-title"><span>Joan Manuel Muñoz Motta</span><span class="badge badge-navy">Jurídico-administrativo</span></div>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:8px;">
+              Perfil público asociado a formación en Derecho, especialización en Derecho Administrativo y propuestas de ordenamiento territorial, gestión del riesgo, turismo rural y soberanía alimentaria.
+            </p>
+            <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:8px;">
+              Fuentes: <strong>SIGEP</strong> y programa <strong>Oporapa Territorio de Vida</strong>.
+            </p>
+            <p style="font-size:0.84rem;color:var(--text-secondary);margin-bottom:0;">
+              La ficha pública de Función Pública consultada para Joan registra formación profesional en Derecho y especialización en Derecho Administrativo, además de experiencia contractual en entidades municipales. Los periodos, funciones, obligaciones y productos deben verificarse con los contratos y sus informes de supervisión; el registro de hoja de vida no reemplaza esos expedientes. <span class="source-cite">Detalle HV+1</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- 6.2 Comparación por dimensión -->
+        <div class="card" style="margin-bottom:18px;">
+          <div class="card-title"><span>6.2 Comparación por dimensión pública</span></div>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Dimensión</th>
+                  <th>Wilmer Castillo</th>
+                  <th>Joan Muñoz</th>
+                  <th>Qué falta para una comparación completa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Formación</strong></td><td>No consolidada en una hoja de vida oficial dentro de este estudio</td><td>Derecho y especialización en Derecho Administrativo registrados en SIGEP</td><td>Certificados y trayectoria completa</td></tr>
+                <tr><td><strong>Experiencia</strong></td><td>Programa lo presenta como comerciante</td><td>Experiencia contractual reportada en entidades públicas</td><td>Certificaciones, fechas, funciones y productos</td></tr>
+                <tr><td><strong>Desarrollo económico</strong></td><td>Café, asistencia agropecuaria, empleo</td><td>Soberanía alimentaria y desarrollo rural</td><td>Metas cuantificadas y proyectos</td></tr>
+                <tr><td><strong>Infraestructura</strong></td><td>Vías rurales, puentes, alcantarillas</td><td>Infraestructura vial como asunto programático</td><td>Presupuestos, diseños y viabilidad</td></tr>
+                <tr><td><strong>Ambiente</strong></td><td>Conservación hídrica y ambiental</td><td>Turismo sostenible y ordenamiento con gestión del riesgo</td><td>Resultados ambientales comprobados</td></tr>
+                <tr><td><strong>Participación</strong></td><td>Veedurías, JAC y participación ciudadana</td><td>Construcción programática y participación</td><td>Actas, mecanismos y resultados verificables</td></tr>
+                <tr><td><strong>Resultado electoral 2023</strong></td><td>680 votos</td><td>1.020 votos</td><td>No permite inferir aceptación actual</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 6.3 Comparación de programas -->
+        <div class="card">
+          <div class="card-title"><span>6.3 Comparación de programas frente a problemas municipales</span></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Problema municipal</th>
+                  <th>Agenda de Wilmer</th>
+                  <th>Agenda de Joan</th>
+                  <th>Indicador objetivo para evaluar propuestas</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Economía cafetera</strong></td><td>Fortalecimiento productivo y asistencia técnica</td><td>Soberanía alimentaria y desarrollo rural</td><td>Productividad, ingreso, comercialización</td></tr>
+                <tr><td><strong>Vías terciarias</strong></td><td>Mantenimiento, placa huella, puentes y maquinaria</td><td>Infraestructura vial</td><td>Km transitables, tiempos y costos</td></tr>
+                <tr><td><strong>Agua y saneamiento</strong></td><td>Acueducto, alcantarillado y residuos</td><td>Servicios y ordenamiento territorial</td><td>Cobertura efectiva, continuidad, calidad</td></tr>
+                <tr><td><strong>Gestión ambiental</strong></td><td>Conservación de fuentes y bosques</td><td>Turismo sostenible y gestión del riesgo</td><td>Calidad de agua, áreas restauradas y riesgo</td></tr>
+                <tr><td><strong>Educación</strong></td><td>Bienestar y oportunidades para jóvenes</td><td>Educación y TIC</td><td>Permanencia, acceso y aprendizaje</td></tr>
+                <tr><td><strong>Gestión pública</strong></td><td>Transparencia, veedurías y participación</td><td>Gestión administrativa y ordenamiento</td><td>Ejecución presupuestal, metas y rendición de cuentas</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout" style="margin-bottom:0;">
+            <strong>Conclusión del comparativo:</strong> los dos programas abordan problemas que efectivamente aparecen en la agenda municipal. La diferencia entre una propuesta y una solución demostrada se establece mediante metas, financiación, competencia institucional, cronograma, ejecución y resultados. No hay evidencia suficiente aquí para declarar que uno tenga mayor capacidad de gobierno que el otro.
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. CALCULADORA DE PARTICIPACIÓN ELECTORAL -->
+      <section id="sec-calculadora" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">07</span> 7. Calculadora de participación electoral: escenario de 5.000 sufragantes</h2>
+          <span class="source-cite">La República+1</span>
+        </div>
+
+        <div class="card">
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:10px;">
+            Puedo calcular el tamaño de la participación necesaria para que en una elección municipal se registren 5.000 sufragantes en total. No puedo convertir ese número en una meta de votos para un candidato, ni calcular cómo conseguirlos o dónde concentrarlos.
+          </p>
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:16px;">
+            En 2023 el censo electoral reportado fue de <strong>8.797 personas habilitadas</strong> y participaron <strong>6.715</strong>, una participación de <strong>76,33%</strong>.
+          </p>
+
+          <h3 style="font-size:1.05rem;margin-bottom:12px;">Calculadora de participación municipal</h3>
+          <div class="calc-grid">
+            <div class="input-group">
+              <label for="calcCenso">Censo electoral</label>
+              <input type="number" id="calcCenso" value="7200" min="1" />
+            </div>
+            <div class="input-group">
+              <label for="calcSufragantes">Total de sufragantes</label>
+              <input type="number" id="calcSufragantes" value="5000" min="0" />
+            </div>
+            <div class="input-group">
+              <label for="calcValidos">Votos válidos estimados</label>
+              <input type="number" id="calcValidos" value="4800" min="0" />
+            </div>
+          </div>
+
+          <div class="grid-4">
+            <div class="kpi-card">
+              <div class="kpi-label">Participación</div>
+              <div class="kpi-value" id="outParticipacion">69.44%</div>
+            </div>
+            <div class="kpi-card red">
+              <div class="kpi-label">Abstención</div>
+              <div class="kpi-value" id="outAbstencion">30.56%</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Votos no válidos estimados</div>
+              <div class="kpi-value" id="outNoValidos">200</div>
+            </div>
+            <div class="kpi-card red">
+              <div class="kpi-label">Válidos / sufragantes</div>
+              <div class="kpi-value" id="outRatioValidos">96.00%</div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px;" class="no-print">
+            <button class="btn btn-primary" id="btnResetCalc">Restablecer escenario</button>
+            <button class="btn" id="btnCenso2023">Aplicar Censo 2023 (8.797)</button>
+          </div>
+
+          <div class="callout warning">
+            Escenario matemático agregado. No predice resultados, ganador, distribución de votos ni comportamiento electoral.
+          </div>
+
+          <div class="callout" style="margin-bottom:0;">
+            <strong>Lectura del escenario de 5.000 sufragantes:</strong> con el censo de 2023, 5.000 participantes representarían el <strong>56,84%</strong> del censo. Eso describe participación total, no el número de votos necesario para ganar. La elección de 2023 tuvo <strong>6.646 votos válidos</strong> y <strong>6.715 sufragantes</strong>; el ganador obtuvo <strong>3.039 votos</strong>. No existe un umbral fijo y universal de 5.000 votos para ser alcalde: el resultado depende de los votos válidos y de la votación de las demás candidaturas. <span class="source-cite">La República+1</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. DINÁMICAS SOCIALES, ECONÓMICAS Y CULTURALES -->
+      <section id="sec-dinamicas" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">08</span> 8. Dinámicas sociales, económicas y culturales</h2>
+        </div>
+
+        <div class="card">
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:14px;">
+            Este apartado debe ser una lectura de la estructura del municipio, no una lista de etiquetas sobre sus habitantes.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Dinámica</th>
+                  <th>Pregunta de diagnóstico</th>
+                  <th>Datos que deben recogerse</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Cafetera y campesina</strong></td><td>¿Cómo inciden cosechas, precios y transporte en los ingresos familiares?</td><td>Producción, costos, precio en finca, empleo</td></tr>
+                <tr><td><strong>Organización comunitaria</strong></td><td>¿Qué capacidad de gestión tienen las JAC y asociaciones?</td><td>JAC activas, actas, proyectos, participación</td></tr>
+                <tr><td><strong>Educación y juventud</strong></td><td>¿Qué barreras afectan permanencia y oportunidades?</td><td>Deserción, transporte, conectividad, oferta</td></tr>
+                <tr><td><strong>Mujeres y cuidado</strong></td><td>¿Qué barreras afectan autonomía económica y acceso a servicios?</td><td>Empleo, emprendimiento, cuidado, atención</td></tr>
+                <tr><td><strong>Adultos mayores y discapacidad</strong></td><td>¿Qué tan accesibles son servicios y espacios públicos?</td><td>Cobertura, accesibilidad, transporte y atención</td></tr>
+                <tr><td><strong>Cultura y deporte</strong></td><td>¿Qué oferta existe y qué tan accesible es?</td><td>Escenarios, actividades, asistencia y continuidad</td></tr>
+                <tr><td><strong>Ambiente</strong></td><td>¿Qué relación hay entre producción, agua y conservación?</td><td>Calidad de agua, uso del suelo, restauración</td></tr>
+                <tr><td><strong>Comercio y empleo</strong></td><td>¿Qué actividades sostienen el empleo local?</td><td>Unidades económicas, formalidad y ocupación</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4 style="font-size:0.95rem;margin-bottom:8px;">Indicadores de dinámica comunitaria</h4>
+          <ul class="clean-list">
+            <li><strong>Participación ciudadana:</strong> asistentes / población convocada, con denominador definido.</li>
+            <li><strong>Continuidad organizativa:</strong> organizaciones activas que acreditan reuniones y actividad durante el año.</li>
+            <li><strong>Ejecución de iniciativas comunitarias:</strong> iniciativas terminadas / iniciativas aprobadas.</li>
+            <li><strong>Acceso a oferta cultural:</strong> participantes registrados / población objetivo.</li>
+            <li><strong>Participación juvenil:</strong> jóvenes participantes / población juvenil del territorio.</li>
+            <li><strong>Accesibilidad:</strong> equipamientos con condiciones verificadas de accesibilidad / equipamientos evaluados.</li>
+          </ul>
+          <div class="callout warning" style="margin-bottom:0;">
+            No se deben interpretar las cifras de asistencia a reuniones como apoyo político. Son indicadores de participación comunitaria.
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CRUCE CON EL PLAN DE DESARROLLO 2024-2027 -->
+      <section id="sec-plan" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">09</span> 9. Cruce con el Plan de Desarrollo 2024–2027</h2>
+          <span class="source-cite">sirhuila.gov.co+1</span>
+        </div>
+
+        <div class="card">
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:14px;">
+            El instrumento vigente es <strong>“Oporapa, una vía para la oportunidad 2024–2027”</strong>, adoptado mediante <strong>Acuerdo Municipal 2024/006</strong>. El documento articula su planeación con las transformaciones nacionales de ordenamiento alrededor del agua, justicia social, alimentación, transformación productiva y convergencia regional.
+          </p>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Prioridad del observatorio</th>
+                  <th>Línea de articulación</th>
+                  <th>Evidencia que debe exigirse</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Agua y saneamiento</strong></td><td>Ordenamiento alrededor del agua</td><td>Cobertura, calidad, continuidad, operación</td></tr>
+                <tr><td><strong>Vías rurales</strong></td><td>Convergencia regional</td><td>Kilómetros intervenidos, transitabilidad y mantenimiento</td></tr>
+                <tr><td><strong>Educación</strong></td><td>Seguridad humana y justicia social</td><td>Matrícula, permanencia, calidad y acceso</td></tr>
+                <tr><td><strong>Economía cafetera</strong></td><td>Derecho a la alimentación y transformación productiva</td><td>Productividad, ingresos y comercialización</td></tr>
+                <tr><td><strong>Ambiente y riesgo</strong></td><td>Justicia ambiental y acción climática</td><td>Restauración, gestión del riesgo y calidad ambiental</td></tr>
+                <tr><td><strong>Transparencia</strong></td><td>Buen gobierno</td><td>Contratos, ejecución, productos y rendición de cuentas</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. MATRIZ MAESTRA DE KPI DEL OBSERVATORIO -->
+      <section id="sec-kpi-maestra" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">10</span> 10. Matriz maestra de KPI del observatorio</h2>
+          <input type="text" id="kpiTableSearch" placeholder="Filtrar KPI o fuente..." style="padding:6px 12px;border-radius:8px;border:1px solid var(--border-color);background:var(--bg-surface);color:var(--text-primary);font-size:0.84rem;" class="no-print" />
+        </div>
+
+        <div class="card">
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:12px;">Esta es la estructura que debe alimentar el tablero municipal.</p>
+          <div class="table-wrap">
+            <table id="masterKpiTable">
+              <thead>
+                <tr>
+                  <th>KPI</th>
+                  <th>Unidad</th>
+                  <th>Periodicidad</th>
+                  <th>Fuente primaria</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Cobertura de acueducto</strong></td><td>% hogares</td><td>Anual</td><td>DANE, SUI, municipio</td></tr>
+                <tr><td><strong>Cobertura de alcantarillado</strong></td><td>% hogares</td><td>Anual</td><td>DANE, SUI, municipio</td></tr>
+                <tr><td><strong>IRCA</strong></td><td>Índice</td><td>Según muestreo</td><td>Autoridad sanitaria</td></tr>
+                <tr><td><strong>Vías transitables</strong></td><td>km y %</td><td>Trimestral</td><td>Inventario vial, Secretaría de Planeación</td></tr>
+                <tr><td><strong>Deserción escolar</strong></td><td>%</td><td>Anual</td><td>SIMAT, Secretaría de Educación</td></tr>
+                <tr><td><strong>Matrícula</strong></td><td>Estudiantes</td><td>Anual</td><td>SIMAT</td></tr>
+                <tr><td><strong>Productividad cafetera</strong></td><td>Producción/ha</td><td>Cosecha</td><td>Comité de Cafeteros, UMATA</td></tr>
+                <tr><td><strong>Empleo formal</strong></td><td>Personas</td><td>Trimestral/anual</td><td>PILA y fuentes oficiales disponibles</td></tr>
+                <tr><td><strong>Gestión contractual</strong></td><td>COP y contratos</td><td>Mensual</td><td>SECOP I y II</td></tr>
+                <tr><td><strong>Ejecución presupuestal</strong></td><td>%</td><td>Trimestral</td><td>FUT/CHIP y reportes municipales</td></tr>
+                <tr><td><strong>Percepción de servicios</strong></td><td>% respuestas</td><td>Semestral</td><td>Encuesta ciudadana neutral</td></tr>
+                <tr><td><strong>Confianza institucional</strong></td><td>% respuestas</td><td>Semestral</td><td>Encuesta ciudadana neutral</td></tr>
+                <tr><td><strong>Participación comunitaria</strong></td><td>Personas y organizaciones</td><td>Trimestral</td><td>Actas y registros de asistencia</td></tr>
+                <tr><td><strong>Riesgo por lluvias</strong></td><td>Eventos y afectaciones</td><td>Por evento</td><td>Gestión del Riesgo, IDEAM</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout" style="margin-bottom:0;">
+            Cada KPI debe conservar <strong>cinco campos obligatorios</strong>: <strong>valor, unidad, año, fuente y nivel geográfico</strong>. Sin esos cinco campos no debe entrar al tablero como dato validado.
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. DOFA MUNICIPAL -->
+      <section id="sec-dofa-municipal" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">11</span> 11. DOFA municipal: desarrollo territorial</h2>
+        </div>
+
+        <div class="card">
+          <div class="dofa-grid" style="margin-bottom:14px;">
+            <div class="dofa-box f">
+              <h4>Fortalezas</h4>
+              <ul class="clean-list">
+                <li>Identidad campesina y economía cafetera.</li>
+                <li>Oferta hídrica y riqueza ambiental que pueden ser gestionadas sosteniblemente.</li>
+                <li>Plan de Desarrollo adoptado y marco institucional de inversión.</li>
+                <li>Intervenciones viales y de saneamiento reportadas.</li>
+              </ul>
+            </div>
+            <div class="dofa-box d">
+              <h4>Debilidades</h4>
+              <ul class="clean-list">
+                <li>Brechas rurales de saneamiento y electricidad.</li>
+                <li>Información municipal dispersa y series de datos incompletas.</li>
+                <li>Dependencia de financiación y cofinanciación externa para obras de gran escala.</li>
+                <li>Necesidad de verificar operación, mantenimiento y cobertura efectiva de las obras.</li>
+              </ul>
+            </div>
+            <div class="dofa-box o">
+              <h4>Oportunidades</h4>
+              <ul class="clean-list">
+                <li>Mejorar comercialización y transformación de productos rurales.</li>
+                <li>Fortalecer acueductos y saneamiento rural.</li>
+                <li>Desarrollar turismo rural con criterios ambientales.</li>
+                <li>Mejorar conectividad, educación y servicios de salud.</li>
+              </ul>
+            </div>
+            <div class="dofa-box a">
+              <h4>Amenazas</h4>
+              <ul class="clean-list">
+                <li>Deslizamientos, crecientes y deterioro de vías en temporadas de lluvias.</li>
+                <li>Deterioro de fuentes hídricas y presión sobre ecosistemas.</li>
+                <li>Variabilidad de precios y costos de producción agropecuaria.</li>
+                <li>Restricciones presupuestales y retrasos contractuales.</li>
+              </ul>
+            </div>
+          </div>
+          <p style="font-size:0.84rem;color:var(--text-muted);margin-bottom:0;">
+            La matriz es una hipótesis técnica inicial: debe validarse con datos de ejecución presupuestal, inventarios de infraestructura, indicadores sectoriales y participación comunitaria.
+          </p>
+        </div>
+      </section>
+
+      <!-- 12. FUENTES DOCUMENTALES -->
+      <section id="sec-fuentes" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">12</span> 12. Fuentes documentales y ruta de verificación</h2>
+        </div>
+
+        <div class="card">
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:10px;">Estas son las fuentes más útiles para completar el observatorio:</p>
+          <ol class="clean-list" style="margin-bottom:0;">
+            <li><strong>Ficha TerriData de Oporapa – DNP:</strong> población, superficie y categoría.</li>
+            <li><strong>Plan de Desarrollo de Oporapa 2024–2027:</strong> diagnóstico, matrícula y líneas de inversión.</li>
+            <li><strong>Diagnóstico de salud municipal:</strong> brechas de servicios públicos y salud.</li>
+            <li><strong>Entrega de alcantarillado en El Carmen:</strong> obra, fecha e inversión reportada.</li>
+            <li><strong>Intervención vial Cruce Saladoblanco–Oporapa:</strong> corredor, diseños y obras previstas.</li>
+            <li><strong>Reporte departamental de emergencias por lluvias:</strong> afectaciones y riesgo.</li>
+            <li><strong>Resultados Alcaldía Oporapa 2023:</strong> resultados electorales históricos.</li>
+            <li><strong>Hoja de vida pública de Joan Muñoz en SIGEP:</strong> formación y experiencia reportada.</li>
+            <li><strong>Programa de gobierno de Wilmer Castillo:</strong> propuesta programática.</li>
+            <li><strong>Programa de gobierno de Joan Muñoz:</strong> propuesta programática.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- CRONOGRAMA DE 90 DÍAS -->
+      <section id="sec-90-ejes" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">AGENDA 90 DÍAS</span> Cronograma de 90 días – Agenda pública de Wilmer Castillo</h2>
+          <div style="display:flex;gap:6px;">
+            <span class="badge badge-navy">12 semanas</span>
+            <span class="badge badge-green">Trabajo territorial</span>
+            <span class="badge badge-red">Comunicación pública</span>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-bottom:18px;">
+          <strong>Objetivo:</strong> desarrollar una agenda documentada sobre las necesidades urbanas y rurales de Oporapa, con participación comunitaria, seguimiento a problemas y propuestas técnicamente sustentadas.
+        </div>
+
+        <!-- 1. Ejes de trabajo -->
+        <div class="card" style="margin-bottom:20px;">
+          <div class="card-title"><span>1. Ejes de trabajo</span></div>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr><th>Eje</th><th>Problema municipal</th><th>Resultado esperado</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Agua y saneamiento</strong></td><td>Diferencias de cobertura urbana y rural</td><td>Inventario de necesidades y soluciones</td></tr>
+                <tr><td><strong>Vías rurales</strong></td><td>Deterioro y dificultades de movilidad</td><td>Registro de puntos críticos</td></tr>
+                <tr><td><strong>Economía campesina</strong></td><td>Costos, comercialización y productividad</td><td>Diagnóstico productivo</td></tr>
+                <tr><td><strong>Educación</strong></td><td>Acceso, transporte y conectividad</td><td>Identificación de brechas</td></tr>
+                <tr><td><strong>Ambiente</strong></td><td>Protección hídrica y gestión del riesgo</td><td>Agenda ambiental documentada</td></tr>
+                <tr><td><strong>Desarrollo comunitario</strong></td><td>Necesidades de organizaciones y sectores</td><td>Registro público de propuestas</td></tr>
+                <tr><td><strong>Transparencia</strong></td><td>Información dispersa sobre inversiones</td><td>Seguimiento ciudadano a proyectos</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 2. Cronograma de actividades -->
+        <h3 style="font-size:1.1rem;margin-bottom:12px;">2. Cronograma de actividades</h3>
+        <div class="grid-3">
+          <!-- Fase I -->
+          <div class="card" style="border-top:4px solid var(--accent-navy);">
+            <div class="card-title"><span>Fase I. Escucha y diagnóstico territorial</span><span class="badge badge-navy">Días 1–30</span></div>
+            <p style="font-size:0.84rem;color:var(--text-secondary);margin-bottom:10px;"><strong>Objetivo:</strong> conocer y documentar las principales problemáticas.</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Sem.</th><th>Actividad territorial</th><th>Actividad digital</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>1</strong></td><td>Revisión documental, Plan de Desarrollo, obras y proyectos</td><td>Publicación de metodología y fuentes</td></tr>
+                  <tr><td><strong>2</strong></td><td>Recorrido abierto por cabecera municipal</td><td>Informe de servicios públicos y saneamiento</td></tr>
+                  <tr><td><strong>3</strong></td><td>Visita de observación a El Carmen</td><td>Registro del estado de infraestructura y servicios</td></tr>
+                  <tr><td><strong>4</strong></td><td>Recorrido por San Roque y otras comunidades rurales</td><td>Informe sobre movilidad y necesidades rurales</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <strong style="font-size:0.84rem;">Productos:</strong>
+            <ul class="clean-list" style="margin-bottom:0;font-size:0.82rem;">
+              <li>Primer diagnóstico territorial.</li>
+              <li>Registro fotográfico autorizado.</li>
+              <li>Inventario de problemas por sector.</li>
+              <li>Mapa de necesidades verificadas.</li>
+              <li>Primer informe público de hallazgos.</li>
+            </ul>
+          </div>
+
+          <!-- Fase II -->
+          <div class="card" style="border-top:4px solid var(--status-amber);">
+            <div class="card-title"><span>Fase II. Formulación de soluciones</span><span class="badge badge-amber">Días 31–60</span></div>
+            <p style="font-size:0.84rem;color:var(--text-secondary);margin-bottom:10px;"><strong>Objetivo:</strong> transformar los problemas documentados en propuestas viables.</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Sem.</th><th>Actividad territorial</th><th>Actividad digital</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>5</strong></td><td>Mesas abiertas sobre agua y saneamiento</td><td>Publicación de diagnóstico y cifras</td></tr>
+                  <tr><td><strong>6</strong></td><td>Conversatorios públicos sobre vías rurales</td><td>Infografías de infraestructura y movilidad</td></tr>
+                  <tr><td><strong>7</strong></td><td>Encuentros abiertos con productores y asociaciones</td><td>Análisis de economía cafetera y comercialización</td></tr>
+                  <tr><td><strong>8</strong></td><td>Espacios de diálogo sobre educación, juventud y conectividad</td><td>Publicación de necesidades y alternativas</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <strong style="font-size:0.84rem;">Productos:</strong>
+            <ul class="clean-list" style="margin-bottom:0;font-size:0.82rem;">
+              <li>Matriz de problemas y soluciones.</li>
+              <li>Estimación preliminar de costos.</li>
+              <li>Identificación de competencias institucionales.</li>
+              <li>Priorización técnica y ambiental.</li>
+              <li>Documento de propuestas abierto a observaciones.</li>
+            </ul>
+          </div>
+
+          <!-- Fase III -->
+          <div class="card" style="border-top:4px solid var(--status-green);">
+            <div class="card-title"><span>Fase III. Transparencia y seguimiento</span><span class="badge badge-green">Días 61–90</span></div>
+            <p style="font-size:0.84rem;color:var(--text-secondary);margin-bottom:10px;"><strong>Objetivo:</strong> publicar resultados, compromisos verificables y avances de la agenda.</p>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Sem.</th><th>Actividad territorial</th><th>Actividad digital</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>9</strong></td><td>Presentación pública de resultados del diagnóstico</td><td>Dashboard de necesidades municipales</td></tr>
+                  <tr><td><strong>10</strong></td><td>Socialización de propuestas de desarrollo</td><td>Publicación de fichas técnicas</td></tr>
+                  <tr><td><strong>11</strong></td><td>Espacio abierto de observaciones ciudadanas</td><td>Respuestas documentadas a preguntas</td></tr>
+                  <tr><td><strong>12</strong></td><td>Presentación del informe final</td><td>Transmisión pública y publicación del informe</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <strong style="font-size:0.84rem;">Productos:</strong>
+            <ul class="clean-list" style="margin-bottom:0;font-size:0.82rem;">
+              <li>Informe de 90 días.</li>
+              <li>Mapa municipal de necesidades.</li>
+              <li>Banco de proyectos potenciales.</li>
+              <li>Matriz de seguimiento.</li>
+              <li>Registro de observaciones y respuestas.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. AGENDA DE VISITAS TERRITORIALES -->
+      <section id="sec-90-visitas" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">90.2</span> 3. Agenda de visitas territoriales</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:12px;">
+              Los recorridos deben documentar necesidades y permitir la participación libre de los habitantes, sin seleccionar comunidades según sus preferencias políticas.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">
+              <span class="badge badge-slate">🏛️ Cabecera municipal · 4,5 • Corporate office • Abierto</span>
+              <span class="badge badge-slate">💧 El Carmen · 5,0 • Housing complex</span>
+              <span class="badge badge-slate">🛣️ San Roque · 4,7 • Park • Abierto</span>
+            </div>
+            <p style="font-size:0.88rem;font-weight:700;">En cada visita se debe utilizar la misma ficha:</p>
+            <ol class="clean-list" style="margin-bottom:0;">
+              <li>Problema reportado.</li>
+              <li>Ubicación verificable.</li>
+              <li>Población o infraestructura afectada.</li>
+              <li>Evidencia fotográfica, con autorización.</li>
+              <li>Competencia institucional responsable.</li>
+              <li>Posible solución.</li>
+              <li>Costo preliminar, cuando sea calculable.</li>
+              <li>Estado de seguimiento.</li>
+            </ol>
+          </div>
+
+          <div class="card no-print">
+            <div class="card-title"><span>Registro interactivo de Ficha de Visita Territorial</span><span class="badge badge-green">Guardado local</span></div>
+            <form id="fichaVisitaForm" style="display:grid;gap:8px;margin-bottom:14px;">
+              <div class="grid-2" style="gap:8px;margin-bottom:0;">
+                <input type="text" id="fProblema" placeholder="1. Problema reportado *" required style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+                <input type="text" id="fUbicacion" placeholder="2. Ubicación verificable *" required style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+              </div>
+              <div class="grid-2" style="gap:8px;margin-bottom:0;">
+                <input type="text" id="fAfectacion" placeholder="3. Población o infraestructura afectada *" required style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+                <input type="text" id="fEvidencia" placeholder="4. Evidencia fotográfica (con autorización)" style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+              </div>
+              <div class="grid-2" style="gap:8px;margin-bottom:0;">
+                <input type="text" id="fCompetencia" placeholder="5. Competencia institucional responsable *" required style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+                <input type="text" id="fSolucion" placeholder="6. Posible solución *" required style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+              </div>
+              <div class="grid-2" style="gap:8px;margin-bottom:0;">
+                <input type="text" id="fCosto" placeholder="7. Costo preliminar (si es calculable)" style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+                <select id="fEstado" style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);">
+                  <option value="Reportado">8. Estado: Reportado</option>
+                  <option value="Verificado con evidencia">8. Estado: Verificado con evidencia</option>
+                  <option value="En gestión institucional">8. Estado: En gestión institucional</option>
+                  <option value="Con respuesta">8. Estado: Con respuesta</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary" style="justify-content:center;">Guardar Ficha en Observatorio</button>
+            </form>
+            <div id="fichaSavedList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PLAN DE COMUNICACIÓN DIGITAL -->
+      <section id="sec-90-comunicacion" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">90.3</span> 4. Plan de comunicación digital</h2>
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:12px;">
+            La comunicación debe informar sobre hechos, hallazgos y propuestas verificables, sin atribuir apoyos políticos ni presentar opiniones individuales como si representaran a toda una comunidad.
+          </p>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr><th>Formato</th><th>Contenido</th><th>Frecuencia sugerida</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Video documental</strong></td><td>Estado de vías, agua y servicios</td><td>1 semanal</td></tr>
+                <tr><td><strong>Infografía</strong></td><td>Indicadores municipales y fuentes</td><td>2 semanales</td></tr>
+                <tr><td><strong>Informe fotográfico</strong></td><td>Avances y problemas documentados</td><td>1 semanal</td></tr>
+                <tr><td><strong>Conversatorio abierto</strong></td><td>Preguntas sobre necesidades municipales</td><td>1 quincenal</td></tr>
+                <tr><td><strong>Video explicativo</strong></td><td>Soluciones y competencias institucionales</td><td>1 semanal</td></tr>
+                <tr><td><strong>Informe de seguimiento</strong></td><td>Estado de compromisos y proyectos</td><td>1 mensual</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <h3 style="font-size:1.05rem;margin-bottom:12px;">Ejemplos de publicaciones</h3>
+        <div class="grid-3">
+          <div class="card" style="border-top:4px solid var(--accent-navy);">
+            <div class="card-title"><span>Publicación 1 – Agua y saneamiento</span></div>
+            <p style="font-size:0.84rem;font-weight:700;margin-bottom:4px;">Dosquebradas verifica estado y calidad de los acueductos rurales</p>
+            <span class="source-cite" style="margin-bottom:10px;">dosquebradas.gov.co</span>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:0;">
+              “El acceso al agua y al saneamiento requiere información clara, infraestructura funcional y seguimiento permanente. Estamos documentando las condiciones de los sistemas urbanos y rurales de Oporapa para identificar las necesidades y las soluciones posibles.”
+            </p>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--status-green);">
+            <div class="card-title"><span>Publicación 2 – Economía campesina</span></div>
+            <p style="font-size:0.84rem;font-weight:700;margin-bottom:4px;">Huila: café, piscicultura y turismo rural</p>
+            <span class="source-cite" style="margin-bottom:10px;">semana.com</span>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:0;">
+              “La economía campesina necesita mejores condiciones de producción, comercialización, asistencia técnica y conectividad. El diagnóstico debe partir de las condiciones reales de nuestros productores.”
+            </p>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--accent-red);">
+            <div class="card-title"><span>Publicación 3 – Vías rurales</span></div>
+            <p style="font-size:0.84rem;font-weight:700;margin-bottom:4px;">Superamos y doblamos meta en placa huella: Secretario del Vías del Huila</p>
+            <span class="source-cite" style="margin-bottom:10px;">huila.gov.co</span>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:0;">
+              “Las vías rurales son fundamentales para la movilidad, la educación, la atención en salud y la comercialización agrícola. Cada punto crítico debe documentarse y tener seguimiento.”
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 90.4 PLAN DE CONTENIDO BASADO EN NECESIDADES (90 DÍAS) -->
+      <section id="sec-plan-contenido" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">90.4</span> Plan de contenido basado en necesidades identificadas (90 días)</h2>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;" class="no-print">
+            <select id="filterContentPhase" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border-color);background:var(--bg-surface);color:var(--text-primary);font-size:0.82rem;">
+              <option value="all">Todas las fases (Semanas 1–12)</option>
+              <option value="Fase I">Fase I · Escucha y diagnóstico (Días 1–30)</option>
+              <option value="Fase II">Fase II · Formulación de soluciones (Días 31–60)</option>
+              <option value="Fase III">Fase III · Transparencia y seguimiento (Días 61–90)</option>
+            </select>
+            <select id="filterContentAxis" style="padding:6px 10px;border-radius:8px;border:1px solid var(--border-color);background:var(--bg-surface);color:var(--text-primary);font-size:0.82rem;">
+              <option value="all">Todas las necesidades / ejes</option>
+              <option value="Agua">Agua y saneamiento</option>
+              <option value="Vías">Vías rurales y riesgo</option>
+              <option value="Economía">Economía campesina y café</option>
+              <option value="Educación">Educación y juventud</option>
+              <option value="Ambiente">Ambiente y gestión del riesgo</option>
+              <option value="Transparencia">Transparencia y Plan de Desarrollo</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="callout" style="margin-bottom:18px;">
+          <strong>Criterio editorial del War Room:</strong> cada pieza de contenido parte de una necesidad verificada en el diagnóstico (brecha rural 81,21%, alcantarillado rural 42,22% vs. entrega en El Carmen 2025, corredor Cruce Saladoblanco–Oporapa 5,8 km, matrícula 2024, economía cafetera y Acuerdo 2024/006), respeta los formatos sugeridos (1 video documental/sem, 2 infografías/sem, 1 informe fotográfico/sem, 1 conversatorio quincenal, 1 video explicativo/sem, 1 informe mensual) y evita atribuir apoyos políticos o presentar cifras sin fuente.
+        </div>
+
+        <div class="card" style="margin-bottom:18px;">
+          <div class="card-title"><span>Parrilla de contenido por semanas (Días 1–90)</span><span class="badge badge-navy" id="contentCountBadge">12 semanas</span></div>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table id="contentPlanTable">
+              <thead>
+                <tr>
+                  <th>Sem.</th>
+                  <th>Fase</th>
+                  <th>Necesidad / Territorio foco</th>
+                  <th>Pieza y mensaje clave (basado en datos)</th>
+                  <th>Formato y frecuencia</th>
+                  <th>Objetivo y llamado ciudadano</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-phase="Fase I" data-axis="Transparencia">
+                  <td><strong>1</strong></td>
+                  <td><span class="badge badge-navy">Fase I</span></td>
+                  <td><strong>Metodología y línea base</strong><br/>Todo Oporapa (81,21% rural)</td>
+                  <td>Apertura del Observatorio: 12.701 hab. (DNP 2024), 150 km², Categoría Sexta y cruce con Acuerdo 2024/006.</td>
+                  <td>Infografía (2) + Video explicativo (1)</td>
+                  <td>Explicar metodología verificable; invitar a reportar problemas con evidencia.</td>
+                </tr>
+                <tr data-phase="Fase I" data-axis="Agua">
+                  <td><strong>2</strong></td>
+                  <td><span class="badge badge-navy">Fase I</span></td>
+                  <td><strong>Agua y saneamiento</strong><br/>Cabecera municipal</td>
+                  <td>Brecha documentada: acueducto 100% vs. 90,67% rural; alcantarillado 95,7% vs. 42,22% rural; IRCA urbano 9,83 vs. 3,34 Huila.</td>
+                  <td>Video documental (1) + Informe fotográfico (1) + Infografía (2)</td>
+                  <td>Documentar calidad, continuidad y gestión de residuos en cabecera.</td>
+                </tr>
+                <tr data-phase="Fase I" data-axis="Agua">
+                  <td><strong>3</strong></td>
+                  <td><span class="badge badge-navy">Fase I</span></td>
+                  <td><strong>Saneamiento e infraestructura</strong><br/>Vereda El Carmen</td>
+                  <td>Verificación de obra entregada el 31/08/2025 (&gt;COP 6.000 M, &gt;2.000 hab.): conexiones domiciliarias, operación y mantenimiento.</td>
+                  <td>Video documental (1) + Informe fotográfico (1) + Conversatorio (1)</td>
+                  <td>Contrastación en terreno de cobertura efectiva y estado educativo (623 est.).</td>
+                </tr>
+                <tr data-phase="Fase I" data-axis="Vías">
+                  <td><strong>4</strong></td>
+                  <td><span class="badge badge-navy">Fase I</span></td>
+                  <td><strong>Vías rurales y conectividad</strong><br/>San Roque y veredas</td>
+                  <td>Corredor Cruce Saladoblanco–Oporapa (5,8 km) frente a la red terciaria y alertas por lluvias de junio 2025.</td>
+                  <td>Video documental (1) + Infografía (2) + Informe mensual (1)</td>
+                  <td>Recoger puntos críticos de derrumbes, drenajes y tiempos de transporte.</td>
+                </tr>
+                <tr data-phase="Fase II" data-axis="Agua">
+                  <td><strong>5</strong></td>
+                  <td><span class="badge badge-amber">Fase II</span></td>
+                  <td><strong>Mesas de agua y saneamiento</strong><br/>Cabecera y acueductos rurales</td>
+                  <td>De la brecha al tablero: los 5 KPIs de agua (cobertura efectiva, agua apta, continuidad, saneamiento adecuado, tratamiento).</td>
+                  <td>Infografía (2) + Video explicativo (1) + Conversatorio abierto</td>
+                  <td>Recibir propuestas comunitarias sobre operación y juntas de acueducto.</td>
+                </tr>
+                <tr data-phase="Fase II" data-axis="Vías">
+                  <td><strong>6</strong></td>
+                  <td><span class="badge badge-amber">Fase II</span></td>
+                  <td><strong>Vías terciarias y riesgo</strong><br/>San Roque, El Carmen, Alto Caparrosa</td>
+                  <td>Costos de mantenimiento, maquinaria, placa huella, puentes y relación con acceso a salud y escuelas.</td>
+                  <td>Infografía (2) + Video documental (1) + Informe fotográfico (1)</td>
+                  <td>Priorizar tramos críticos según magnitud, beneficiarios y viabilidad.</td>
+                </tr>
+                <tr data-phase="Fase II" data-axis="Economía">
+                  <td><strong>7</strong></td>
+                  <td><span class="badge badge-amber">Fase II</span></td>
+                  <td><strong>Economía campesina y café</strong><br/>Veredas productoras</td>
+                  <td>8 dimensiones productivas: toneladas/ha, precio en finca, costos, asociatividad, empleo rural, transformación y turismo.</td>
+                  <td>Video documental (1) + Infografía (2) + Conversatorio abierto</td>
+                  <td>Documentar barreras de comercialización con productores y asociaciones.</td>
+                </tr>
+                <tr data-phase="Fase II" data-axis="Educación">
+                  <td><strong>8</strong></td>
+                  <td><span class="badge badge-amber">Fase II</span></td>
+                  <td><strong>Educación, juventud y ambiente</strong><br/>Alto Caparrosa (63 est.) y sedes</td>
+                  <td>Matrícula, deserción, transporte escolar, conectividad, oferta cultural/juvenil y protección de microcuencas (POMCA).</td>
+                  <td>Video explicativo (1) + Informe fotográfico (1) + Informe mensual (1)</td>
+                  <td>Abrir diálogo con jóvenes, docentes y familias sobre permanencia escolar.</td>
+                </tr>
+                <tr data-phase="Fase III" data-axis="Transparencia">
+                  <td><strong>9</strong></td>
+                  <td><span class="badge badge-green">Fase III</span></td>
+                  <td><strong>Dashboard de necesidades</strong><br/>Todo el municipio</td>
+                  <td>Presentación pública de resultados del diagnóstico y mapa geográfico de necesidades y oportunidades.</td>
+                  <td>Infografía (2) + Video explicativo (1) + Dashboard web</td>
+                  <td>Mostrar hallazgos consolidados por vereda y sector.</td>
+                </tr>
+                <tr data-phase="Fase III" data-axis="Ambiente">
+                  <td><strong>10</strong></td>
+                  <td><span class="badge badge-green">Fase III</span></td>
+                  <td><strong>Fichas técnicas y proyectos</strong><br/>Agua, vías, café, riesgo</td>
+                  <td>Socialización del banco de proyectos potenciales con matriz de 4 variables (necesidad, beneficiarios, brecha, viabilidad).</td>
+                  <td>Video explicativo (1) + Infografía (2) + Fichas técnicas</td>
+                  <td>Presentar soluciones diferenciadas por competencia institucional.</td>
+                </tr>
+                <tr data-phase="Fase III" data-axis="Transparencia">
+                  <td><strong>11</strong></td>
+                  <td><span class="badge badge-green">Fase III</span></td>
+                  <td><strong>Observaciones ciudadanas</strong><br/>Participación abierta</td>
+                  <td>Respuestas documentadas a preguntas sobre costos preliminares, contratos (SECOP) y seguimiento presupuestal (FUT/CHIP).</td>
+                  <td>Conversatorio abierto + Informe fotográfico (1)</td>
+                  <td>Medir KPI de atención de observaciones (respondidas / recibidas × 100).</td>
+                </tr>
+                <tr data-phase="Fase III" data-axis="Transparencia">
+                  <td><strong>12</strong></td>
+                  <td><span class="badge badge-green">Fase III</span></td>
+                  <td><strong>Expediente público Día 90</strong><br/>Cierre de ciclo</td>
+                  <td>Transmisión pública y entrega del expediente: diagnóstico urbano/rural, mapa, evidencias y tablero de KPIs con fuentes.</td>
+                  <td>Transmisión en vivo + Informe de seguimiento final (1)</td>
+                  <td>Consolidar rendición de cuentas y hoja de ruta verificable.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 90.5 ESTRUCTURA DE CAMPAÑA POR EQUIPOS, LÍDERES, COORDINADORES Y PUESTOS DE TRABAJO -->
+      <section id="sec-estructura-campana" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">90.5</span> Estructura de campaña: equipos, líderes, coordinadores y puestos de trabajo</h2>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:18px;">
+          <div class="card" style="border-top:4px solid var(--accent-red);">
+            <div class="card-title"><span>1. Dirección y Gerencia</span><span class="badge badge-red">Mando</span></div>
+            <ul class="clean-list" style="margin-bottom:0;">
+              <li><strong>Candidatura / Vocería Principal:</strong> Wilmer Castillo Cruz (agenda pública, recorridos y vocería).</li>
+              <li><strong>Gerente de Campaña / Jefe de War Room:</strong> Dirección operativa de los 90 días, control de KPIs y coordinación entre áreas.</li>
+              <li><strong>Secretaría Técnica de Agenda:</strong> Programación de visitas, actas, convocatorias y archivo documental.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--accent-navy);">
+            <div class="card-title"><span>2. Prensa y Comunicaciones</span><span class="badge badge-navy">Difusión</span></div>
+            <ul class="clean-list" style="margin-bottom:0;">
+              <li><strong>Jefe de Prensa y Estrategia Digital:</strong> Línea editorial, boletines, vocería y relación con medios locales.</li>
+              <li><strong>Productor Audiovisual y Fotógrafo:</strong> Videos documentales, explicativos y registro fotográfico autorizado.</li>
+              <li><strong>Community Manager y Diseñador:</strong> Infografías semanales, parrilla digital, moderación de conversatorios.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--status-amber);">
+            <div class="card-title"><span>3. Jurídico y Normativo</span><span class="badge badge-amber">Blindaje</span></div>
+            <ul class="clean-list" style="margin-bottom:0;">
+              <li><strong>Coordinador Jurídico / Abogado Electoral:</strong> Cumplimiento de normativa electoral, publicidad y autorizaciones de imagen.</li>
+              <li><strong>Abogado de Gestión Pública y SECOP:</strong> Revisión de competencias institucionales, Acuerdo 2024/006 y contratación pública.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--status-green);">
+            <div class="card-title"><span>4. Contable y Administrativo</span><span class="badge badge-green">Finanzas</span></div>
+            <ul class="clean-list" style="margin-bottom:0;">
+              <li><strong>Contador Público Titulado:</strong> Libros contables, reportes CNE / Cuentas Claras, topes y auditoría de ingresos/gastos.</li>
+              <li><strong>Tesorero / Administrador Logístico:</strong> Presupuesto de recorridos, viáticos, transporte, sonido y soportes de pago.</li>
+              <li><strong>Auxiliar de Soportes y Archivo:</strong> Facturación electrónica, contratos de servicios y recibos de caja.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--accent-navy);">
+            <div class="card-title"><span>5. Equipo Técnico y Observatorio</span><span class="badge badge-navy">Datos</span></div>
+            <ul class="clean-list" style="margin-bottom:0;">
+              <li><strong>Coordinador Programático:</strong> Formulación de fichas técnicas de proyectos y matriz de problemas/soluciones.</li>
+              <li><strong>Analista de Datos y KPIs:</strong> Control de los 14 KPIs maestros con los 5 campos obligatorios (valor, unidad, año, fuente, nivel).</li>
+              <li><strong>Especialista SIG / Cartografía:</strong> Georreferenciación de veredas, acueductos, vías críticas, escuelas y puestos de salud.</li>
+            </ul>
+          </div>
+
+          <div class="card" style="border-top:4px solid var(--accent-red);">
+            <div class="card-title"><span>6. Red Territorial y Líderes</span><span class="badge badge-red">Territorio</span></div>
+            <ul class="clean-list" style="margin-bottom:0;">
+              <li><strong>Coordinador General Territorial:</strong> Articulación de recorridos veredales y fichas de visita.</li>
+              <li><strong>Coordinadores Zonales:</strong> Cabecera municipal, Vereda El Carmen, San Roque, Alto Caparrosa y Resto de veredas.</li>
+              <li><strong>Líderes Sectoriales:</strong> Cafeteros/productores, JAC, Juventud/educación, Mujeres y Ambiente.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Matriz completa de puestos de trabajo -->
+        <div class="card" style="margin-bottom:18px;">
+          <div class="card-title"><span>Matriz detallada de puestos de trabajo y responsabilidades (90 días)</span></div>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Área</th>
+                  <th>Puesto de trabajo</th>
+                  <th>Responsabilidad principal</th>
+                  <th>Entregable clave</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Dirección</td><td><strong>Gerente de Campaña (War Room)</strong></td><td>Dirigir ejecución de las 3 fases, alinear equipos y revisar tablero de control semanal.</td><td>Informe semanal de avance (0–100%)</td></tr>
+                <tr><td>Prensa</td><td><strong>Jefe de Prensa</strong></td><td>Redactar comunicados, coordinar entrevistas, validar publicaciones sin atribuir apoyos políticos.</td><td>Parrilla semanal e informes públicos</td></tr>
+                <tr><td>Prensa</td><td><strong>Productor Audiovisual / Fotógrafo</strong></td><td>Grabar recorridos, testimonios autorizados y editar videos documentales y explicativos.</td><td>2 videos/semana + banco fotográfico</td></tr>
+                <tr><td>Prensa</td><td><strong>Community Manager / Diseñador</strong></td><td>Diseñar 2 infografías semanales, gestionar redes y moderar conversatorios quincenales.</td><td>Piezas gráficas y reporte de alcance</td></tr>
+                <tr><td>Jurídico</td><td><strong>Abogado Electoral y Normativo</strong></td><td>Revisar piezas publicitarias, permisos de eventos, tratamiento de datos y autorizaciones de foto.</td><td>Visto bueno jurídico y actas de autorización</td></tr>
+                <tr><td>Jurídico</td><td><strong>Abogado de Contratación / SECOP</strong></td><td>Verificar competencias municipales/departamentales y revisar contratos públicos en SECOP I y II.</td><td>Conceptos de viabilidad institucional</td></tr>
+                <tr><td>Contable</td><td><strong>Contador Público</strong></td><td>Llevar contabilidad oficial, conciliaciones, topes legales y presentación ante Cuentas Claras.</td><td>Estados financieros y reporte CNE</td></tr>
+                <tr><td>Contable</td><td><strong>Tesorero y Logística</strong></td><td>Administrar recursos, cotizaciones, transporte de recorridos, refrigerios y logística de mesas.</td><td>Flujo de caja y soportes de gasto</td></tr>
+                <tr><td>Técnica</td><td><strong>Coordinador Programático</strong></td><td>Convertir problemas documentados en fichas técnicas con costos preliminares y matriz de 4 variables.</td><td>Banco de proyectos potenciales</td></tr>
+                <tr><td>Técnica</td><td><strong>Analista de Datos y KPIs</strong></td><td>Mantener el tablero maestro (14 KPIs) y procesar observaciones ciudadanas recibidas.</td><td>Dashboard de necesidades y KPIs</td></tr>
+                <tr><td>Territorio</td><td><strong>Coordinador Cabecera Municipal</strong></td><td>Organizar recorridos urbanos, levantamiento de saneamiento/residuos y mesas de comercio.</td><td>Fichas urbanas verificadas</td></tr>
+                <tr><td>Territorio</td><td><strong>Coordinador Vereda El Carmen</strong></td><td>Hacer seguimiento al alcantarillado 2025, sede educativa (623 est.) y vías de acceso.</td><td>Diagnóstico integral El Carmen</td></tr>
+                <tr><td>Territorio</td><td><strong>Coordinador San Roque y Norte</strong></td><td>Documentar transitabilidad, drenajes, puntos críticos de derrumbes y acueductos rurales.</td><td>Inventario vial y de riesgo zona norte</td></tr>
+                <tr><td>Territorio</td><td><strong>Coordinador Alto Caparrosa y Rural</strong></td><td>Articular veredas dispersas, matrícula rural (63 est.), conectividad y líderes de JAC.</td><td>Mapa de necesidades veredales</td></tr>
+                <tr><td>Sectorial</td><td><strong>Líderes Gremiales y Comunitarios</strong></td><td>Convocar asociaciones cafeteras, juntas de acción comunal, jóvenes, mujeres y adultos mayores.</td><td>Actas de mesas y registro agregado</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Directorio interactivo del equipo -->
+        <div class="card no-print">
+          <div class="card-title"><span>Directorio operativo de responsables (Asignación editable en War Room)</span><span class="badge badge-green">Guardado local</span></div>
+          <form id="teamRosterForm" style="display:grid;gap:8px;margin-bottom:14px;">
+            <div class="grid-4" style="gap:8px;margin-bottom:0;">
+              <select id="tArea" style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);">
+                <option value="Dirección / War Room">Dirección / War Room</option>
+                <option value="Prensa y Comunicaciones">Prensa y Comunicaciones</option>
+                <option value="Jurídico">Jurídico</option>
+                <option value="Contable y Financiero">Contable y Financiero</option>
+                <option value="Equipo Técnico / Datos">Equipo Técnico / Datos</option>
+                <option value="Coordinador Territorial">Coordinador Territorial</option>
+                <option value="Líder Sectorial / Veredal">Líder Sectorial / Veredal</option>
+              </select>
+              <input type="text" id="tPuesto" placeholder="Puesto (ej. Jefe de Prensa, Contador) *" required style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+              <input type="text" id="tNombre" placeholder="Nombre del responsable *" required style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+              <input type="text" id="tZona" placeholder="Zona / Teléfono / Contacto" style="padding:8px;border-radius:6px;border:1px solid var(--border-color);background:var(--bg-surface-alt);color:var(--text-primary);" />
+            </div>
+            <button type="submit" class="btn btn-navy" style="justify-content:center;">Agregar integrante al directorio del War Room</button>
+          </form>
+          <div id="teamRosterList"></div>
+        </div>
+      </section>
+
+      <!-- 5. INDICADORES Y 6. TABLERO DE CONTROL DE LOS 90 DÍAS -->
+      <section id="sec-90-indicadores" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">90.6</span> 5. Indicadores para evaluar los 90 días &amp; 6. Tablero de control</h2>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-title"><span>5. Indicadores para evaluar los 90 días</span></div>
+            <p style="font-size:0.86rem;color:var(--text-secondary);margin-bottom:10px;">
+              Estos indicadores miden el trabajo público realizado, no aceptación electoral.
+            </p>
+            <div class="table-wrap" style="margin-bottom:0;">
+              <table>
+                <thead><tr><th>KPI</th><th>Fórmula</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Cobertura territorial documentada</strong></td><td>Sectores documentados / sectores programados × 100</td></tr>
+                  <tr><td><strong>Problemas verificados</strong></td><td>Problemas con evidencia / problemas reportados × 100</td></tr>
+                  <tr><td><strong>Seguimiento institucional</strong></td><td>Solicitudes con respuesta / solicitudes presentadas × 100</td></tr>
+                  <tr><td><strong>Propuestas técnicamente formuladas</strong></td><td>Propuestas con ficha técnica completa</td></tr>
+                  <tr><td><strong>Publicaciones informativas</strong></td><td>Publicaciones efectivamente realizadas</td></tr>
+                  <tr><td><strong>Transparencia documental</strong></td><td>Informes publicados / informes programados × 100</td></tr>
+                  <tr><td><strong>Participación ciudadana</strong></td><td>Participantes registrados de forma agregada</td></tr>
+                  <tr><td><strong>Atención de observaciones</strong></td><td>Observaciones respondidas / observaciones recibidas × 100</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">
+              <span>6. Tablero de control de los 90 días — Seguimiento de actividades</span>
+              <span class="badge badge-navy" id="checklistPct">0%</span>
+            </div>
+            <p id="checklistCount" style="font-size:0.86rem;font-weight:700;color:var(--text-secondary);">0 de 12 actividades marcadas como realizadas</p>
+            <div class="progress-outer">
+              <div class="progress-inner" id="checklistProgressBar"></div>
+            </div>
+
+            <div id="checklistContainer">
+              <div class="checklist-item"><input type="checkbox" /><span>Diagnóstico documental municipal</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Recorrido y diagnóstico de cabecera</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Documentación de El Carmen</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Documentación de San Roque</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Inventario de vías rurales</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Diagnóstico de agua y saneamiento</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Diagnóstico de economía campesina</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Diagnóstico de educación y juventud</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Formulación de propuestas técnicas</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Mapa de necesidades y oportunidades</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Publicación de informe intermedio</span></div>
+              <div class="checklist-item"><input type="checkbox" /><span>Presentación de informe final</span></div>
+            </div>
+
+            <button class="btn btn-primary no-print" id="btnResetChecklist" style="margin-top:10px;">Reiniciar seguimiento</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. RESULTADO ESPERADO AL DÍA 90 -->
+      <section id="sec-90-resultado" class="section-block">
+        <div class="section-header">
+          <h2 class="section-title"><span class="section-tag">90.7</span> 7. Resultado esperado al día 90</h2>
+        </div>
+
+        <div class="card">
+          <p style="font-size:0.92rem;font-weight:700;margin-bottom:10px;">El resultado debe ser un expediente público con:</p>
+          <div class="grid-4" style="margin-bottom:0;">
+            <div class="kpi-card">
+              <div class="kpi-label">Entregable 1</div>
+              <div style="font-weight:700;font-size:0.95rem;margin-top:6px;">Diagnóstico urbano y rural de Oporapa.</div>
+            </div>
+            <div class="kpi-card red">
+              <div class="kpi-label">Entregable 2</div>
+              <div style="font-weight:700;font-size:0.95rem;margin-top:6px;">Mapa geográfico de necesidades y oportunidades.</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Entregable 3</div>
+              <div style="font-weight:700;font-size:0.95rem;margin-top:6px;">Evidencias de recorridos y observaciones comunitarias.</div>
+            </div>
+            <div class="kpi-card red">
+              <div class="kpi-label">Entregable 4</div>
+              <div style="font-weight:700;font-size:0.95rem;margin-top:6px;">Indicadores municipales con fuentes.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="imageModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">✕ Cerrar</button>
+      <img id="modalImg" src="" alt="Vista ampliada" />
+      <p id="modalCaption" style="margin-top:8px;font-size:0.86rem;font-weight:600;color:var(--text-primary);text-align:center;"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
